@@ -1,0 +1,38 @@
+export const trainers = [
+  {
+    id: 1,
+    name: "امیر رضایی",
+    specialty: "بدنسازی و پاورلیفتینگ",
+    experience: "۱۲ سال",
+    image: "https://images.unsplash.com/photo-1567013127542-490d757e5fab?w=600&q=80",
+    social: { instagram: "#", telegram: "#" },
+    certifications: ["NSCA-CPT", "ISSA"],
+  },
+  {
+    id: 2,
+    name: "سارا محمدی",
+    specialty: "تناسب اندام و یوگا",
+    experience: "۸ سال",
+    image: "https://images.unsplash.com/photo-1594381898411-8465977a72d4?w=600&q=80",
+    social: { instagram: "#", telegram: "#" },
+    certifications: ["RYT-500", "ACE"],
+  },
+  {
+    id: 3,
+    name: "کیوان احمدی",
+    specialty: "کراس فیت و HIIT",
+    experience: "۱۰ سال",
+    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80",
+    social: { instagram: "#", telegram: "#" },
+    certifications: ["CrossFit L2", "NASM"],
+  },
+  {
+    id: 4,
+    name: "نیلوفر کریمی",
+    specialty: "تغذیه ورزشی و کاهش وزن",
+    experience: "۷ سال",
+    image: "https://images.unsplash.com/photo-1518611010798-8c8c4b2e2e2b?w=600&q=80",
+    social: { instagram: "#", telegram: "#" },
+    certifications: ["Precision Nutrition", "ISSN"],
+  },
+];
